@@ -5,3 +5,4 @@ def login(username, password):
     Args:
         username (str): The username of the user.
         password (str): The password of the user.
+    """
